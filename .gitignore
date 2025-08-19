@@ -81,3 +81,6 @@ db.sqlite3
 credentials.json
 auth.json
 .credentials/
+
+# Claude Code settings
+.claude/
